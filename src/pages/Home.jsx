@@ -12,7 +12,7 @@ export default function Home() {
         <div className="hero-content">
 
           <span>
-            WELCOME TO TRAVELNEST
+            WELCOME sss TO TRAVELNEST
           </span>
 
           <h1>
