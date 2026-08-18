@@ -19,6 +19,8 @@ export default function Booking() {
     destination: "",
     date: "",
     travelers: ""
+
+    
   })
   const [errors, setErrors] = useState({})
   const [success, setSuccess] = useState(false)
